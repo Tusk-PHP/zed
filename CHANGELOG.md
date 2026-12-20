@@ -18,6 +18,12 @@ This changelog is written for people installing the extension; it does not follo
 
 ## [Unreleased]
 
+## [0.22.1] - 2026-12-20
+
+Still bundles **Tusk PHP language server 0.22.0**.
+
+- The README explains how to open Drupal's `.module`, `.install`, `.theme`, `.inc`, `.profile` and `.engine` files as PHP with Zed's `file_types` setting, so the server can index them.
+
 ## [0.22.0] - 2026-12-20
 
 Bundles **Tusk PHP language server 0.22.0** —
