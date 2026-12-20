@@ -6,6 +6,26 @@ server with Laravel and Symfony awareness.
 The extension downloads the `tusk-php` language server binary from
 [Tusk-PHP/lsp releases](https://github.com/Tusk-PHP/lsp/releases) on first use.
 
+## Drupal files
+
+Drupal keeps PHP in `.module`, `.install`, `.theme`, `.inc`, `.profile` and `.engine`
+files. Zed's PHP language doesn't claim them, so they open as plain text and Tusk never
+sees them. A Zed extension can only add file suffixes to languages it defines itself, so
+map them in the Drupal project's `.zed/settings.json`:
+
+```json
+{
+  "file_types": {
+    "PHP": ["module", "install", "theme", "inc", "profile", "engine"]
+  }
+}
+```
+
+Use the project's settings rather than your user settings: `.inc` and `.theme` mean
+other things in other projects (a Windows `.theme` file is INI). Tusk then analyses
+these files like any other PHP file, and indexes and watches them in a Drupal project
+even before they're opened.
+
 ## LSP version
 
 This extension is pinned to a specific, tested LSP version — see
