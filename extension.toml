@@ -7,9 +7,10 @@ repository = "https://github.com/Tusk-PHP/zed"
 authors = ["Open Southeners"]
 
 [language_servers.tusk-php]
-languages = ["PHP", "Blade", "JSON"]
+languages = ["PHP", "Blade", "JSON", "YAML"]
 
 [language_servers.tusk-php.language_ids]
 PHP = "php"
 Blade = "blade"
 JSON = "json"
+YAML = "yaml"
