@@ -18,6 +18,21 @@ This changelog is written for people installing the extension; it does not follo
 
 ## [Unreleased]
 
+## [0.24.0] - 2026-12-23
+
+Bundles **Tusk PHP language server 0.24.0** —
+[what's new in the server](https://github.com/Tusk-PHP/lsp/releases/tag/0.24.0).
+It fixes two security problems in opening projects you don't trust, so update
+soon ([advisories](https://github.com/Tusk-PHP/lsp/security/advisories)).
+
+- **Several folders in one window**: every folder you open is indexed, with its own Composer autoloading, PHP version and framework.
+- **Files**: renaming or moving a PHP file or folder updates its namespace, class and references.
+- **Code lens**: reference and implementation counts appear above classes, methods and functions, once Zed's `code_lens` setting is on.
+- **Livewire**: `wire:` attributes, `$wire`, component tags, events and Volt components complete and navigate, and renaming a component's property or method changes its view too.
+- **Drupal**: plugin ids, route names and entity types complete and go to their definition, and `getStorage('node')->load()` is typed.
+- In Drupal's `*.routing.yml` and `*.links.*.yml` files, route names complete and go to their definition.
+- `phpBinary`, `phpstanPath` and `pintPath` are ignored in a project's `.tusk-php.json`: set them in `lsp.tusk-php.initialization_options` instead.
+
 ## [0.23.0] - 2026-12-21
 
 Bundles **Tusk PHP language server 0.23.0** —
