@@ -32,6 +32,11 @@ This extension is pinned to a specific, tested LSP version — see
 [`tusk-lsp.toml`](./tusk-lsp.toml). The downloaded binary is verified against the
 SHA-256 sums declared there before it is used.
 
+## Issues
+
+Bugs and feature requests, for the extension too, are tracked in
+[Tusk-PHP/lsp](https://github.com/Tusk-PHP/lsp/issues). Pull requests go here.
+
 ## Development
 
 ```bash
